@@ -14,9 +14,9 @@ pagetitle: 玉露の続き物シリーズ
 
 ### Vol.11（v11.0）
 
-- [tk-omnibus-release-v11.0.zip](https://github.com/lpre-ys/tk-omnibus-release/releases/download/v11.0/tk-omnibus-release-v11.0.zip)（約35MB / 36,696,436 バイト）
+- [tk-omnibus-release-v11.0.zip](https://github.com/lpre-ys/tk-omnibus-release/releases/download/v11.0/tk-omnibus-release-v11.0.zip)（約35MB / 36,669,535 バイト）
 - [v11.0 のリリースページ](https://github.com/lpre-ys/tk-omnibus-release/releases/tag/v11.0)
-- SHA-256: `7e02c978591bdfdab17e31048058871e1962f019ba22f69167d102beaec133fd`
+- SHA-256: `1f2d508f5ca50b4ecf303ce2d086454786de232e27d0befb77ff5b2454932ce3`
 
 ## 作品について
 
